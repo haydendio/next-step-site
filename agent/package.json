@@ -1,0 +1,13 @@
+{
+  "name": "jobtread-photo-agent",
+  "version": "1.0.0",
+  "description": "Watches JobTread for new jobs and automatically uploads Google Maps Street View and Satellite photos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0"
+  }
+}
